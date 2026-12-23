@@ -1,6 +1,6 @@
 {
   "title": "Historie (Project Vinland)",
-  "description": "You can find chapters for Historie by Hitoshi Iwaaki translated by scanlation groups Hox and Project Vinland here.\n\nNote: chapters 1-80 are not listed here as they have been officially released in English. Please buy the chapters on the K Manga platform by Kodansha to read them and support the author.\n\nSynopsis: Historie takes place in ancient Greece and follows the life of Eumenes and his childhood, who would later in his life grow up to be the secretary and general to Alexander the Great.",
+  "description": "You can find chapters for Historie by Hitoshi Iwaaki translated by scanlation groups Hox and Project Vinland here.\n\nNote: chapter 125 immediately follows chapter 107. The magazine and volume chapter numberings are different. There are no missing chapters.\n\nSynopsis: Historie takes place in ancient Greece and follows the life of Eumenes and his childhood, who would later in his life grow up to be the secretary and general to Alexander the Great.",
   "artist": "Hitoshi Iwaaki",
   "author": "Hitoshi Iwaaki",
   "cover": "https://mangadex.org/covers/fa3b04d5-399f-4c92-80b9-a43f413ea932/2eff65c3-3914-4c9b-a6da-e9cb509c696e.jpg",
@@ -219,6 +219,14 @@
       "last_updated": "1749845332",
       "groups": {
         "Project Vinland": "/proxy/api/imgchest/chapter/ljyqrznvx42"
+      }
+    },
+    "125": {
+      "title": "Attalus' Rebellion",
+      "volume": "",
+      "last_updated": "1798038000",
+      "groups": {
+        "Project Vinland": "/proxy/api/imgchest/chapter/l7pjgqj8k7o"
       }
     },
     "107.5": {
